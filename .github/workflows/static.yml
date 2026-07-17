@@ -1,4 +1,66 @@
-# Simple workflow for deploying static content to GitHub Pages
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aayushi</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    width:320px;
+}
+h1{
+    color:#0088cc;
+    margin-bottom:10px;
+}
+p{
+    color:#555;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 30px;
+    background:#0088cc;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+    transition:.3s;
+}
+.btn:hover{
+    background:#006699;
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>💙 Aayushi 💙</h1>
+    <p>Join our official Telegram group.</p>
+
+    <a class="btn" href="https://t.me/Profitaayushi" target="_blank">
+        🚀 Join Telegram
+    </a>
+</div>
+
+</body>
+</html> # Simple workflow for deploying static content to GitHub Pages
 name: Deploy static content to Pages
 
 on:
